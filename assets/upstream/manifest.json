@@ -1,0 +1,818 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-10T02:07:47Z",
+  "purpose": "Pinned, byte-preserving upstream source snapshots for reference and attribution. These archives are data, not active skills or executable instructions.",
+  "retrieval_method": "HTTPS git clone --depth 1 --no-checkout, followed by git ls-tree and git show at the recorded commit; original repository blobs are stored in ZIP archives.",
+  "integrity_method": "Each downloaded blob was checked against its Git blob SHA-1 and given a SHA-256 digest. Every ZIP was re-opened and all members, lengths and SHA-256 digests were verified.",
+  "execution_policy": "No upstream scripts were executed; no package dependencies were installed; no nested upstream skills were activated. Snapshot archive permissions are normalized to 0644; original Git modes are recorded per file.",
+  "sources": [
+    {
+      "id": "reverse-engineering-texts",
+      "repository": "dimonier/skills",
+      "repository_url": "https://github.com/dimonier/skills",
+      "commit_sha": "4ea50c5fe0505bc1e50d545543916ef134eb20d1",
+      "commit_url": "https://github.com/dimonier/skills/commit/4ea50c5fe0505bc1e50d545543916ef134eb20d1",
+      "commit_timestamp": "2026-12-08T09:58:20+03:00",
+      "acquired_utc": "2026-12-10T02:07:47Z",
+      "license": "MIT",
+      "license_holder": "Copyright (c) 2026 Dmitry Ulanov",
+      "license_file": "LICENSE",
+      "license_source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/LICENSE",
+      "scope": {
+        "directory_prefixes": [
+          "reverse-engineering-texts/"
+        ],
+        "additional_files": [
+          "LICENSE"
+        ],
+        "note": "Complete reverse-engineering-texts directory, including all references, plus repository LICENSE. Other skills and root README are outside scope."
+      },
+      "complete_for_selected_scope": true,
+      "missing_files": [],
+      "files": [
+        {
+          "relative_path": "LICENSE",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/LICENSE",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/LICENSE",
+          "git_blob_sha1": "a242f3167379a919166dae6b4253bd1fb91685f6",
+          "git_mode": "100644",
+          "sha256": "0bc752e4b2e5e66afe7f51eb1a56caea098bb3255531ffad6621eb1fe51a68cf",
+          "bytes": 1143,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "reverse-engineering-texts/SKILL.md",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/SKILL.md",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/SKILL.md",
+          "git_blob_sha1": "90e3834f26b9122779482d3e1eeb806428666288",
+          "git_mode": "100644",
+          "sha256": "2b6815d5af227fa56486bd02feb3a6aa47c07843571851c4ab131ad38a345c49",
+          "bytes": 10938,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "reverse-engineering-texts/references/framework-markers.md",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/framework-markers.md",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/framework-markers.md",
+          "git_blob_sha1": "d31e0e7c13c12525e4f95e3183cd30ea56a38375",
+          "git_mode": "100644",
+          "sha256": "15fa7f4094d14ecade6be0771811e05210279ee8d7082f845d96b1a2c0d88040",
+          "bytes": 2564,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "reverse-engineering-texts/references/index.md",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/index.md",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/index.md",
+          "git_blob_sha1": "9163febf8dbfefe6fd6af7f2bb67da6119ed96e2",
+          "git_mode": "100644",
+          "sha256": "253c79b39bb92c3578465d7454c422baa1b4cdb59e6c77d87959923a578b5630",
+          "bytes": 1196,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "reverse-engineering-texts/references/mode-selection.md",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/mode-selection.md",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/mode-selection.md",
+          "git_blob_sha1": "c7ec26f1d53a89ae8a22d98df791328bd8d7f978",
+          "git_mode": "100644",
+          "sha256": "d3a0cb27853e9b1eddca2be5ba285f3bd32108706d1ec7c6d4eb67ab3418302d",
+          "bytes": 1091,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "reverse-engineering-texts/references/modeA-mini.md",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/modeA-mini.md",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/modeA-mini.md",
+          "git_blob_sha1": "f04c52e2b1271689e684654b2d92adc33c1d319d",
+          "git_mode": "100644",
+          "sha256": "2de3bda68de95157f1dc23c5643549060c3bad70ea4da8f406d5fc9239f0f333",
+          "bytes": 6265,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "reverse-engineering-texts/references/modeA-scientific-mini.md",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/modeA-scientific-mini.md",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/modeA-scientific-mini.md",
+          "git_blob_sha1": "5d092ded9704a626c43e92843d3f9f369b2e9bd4",
+          "git_mode": "100644",
+          "sha256": "3fc3e9128b268d2b6c3e6ce98263750204b8ea7f5ba0d3a701e40eec74285a74",
+          "bytes": 6040,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "reverse-engineering-texts/references/modeC-philosophical-ambiguity.md",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/modeC-philosophical-ambiguity.md",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/modeC-philosophical-ambiguity.md",
+          "git_blob_sha1": "a91005c1a23661198e8fbc7ab9f9f230954b6efb",
+          "git_mode": "100644",
+          "sha256": "9d3848d719754f8ce43ab7c79da976738dda8cb8a6816ae2c7891c98357d13f1",
+          "bytes": 7444,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "reverse-engineering-texts/references/quality-gates.md",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/quality-gates.md",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/quality-gates.md",
+          "git_blob_sha1": "3664eda2f7458413e4f7a0a46c2683d8a46fda81",
+          "git_mode": "100644",
+          "sha256": "922fd9f1bc6ecde1d91799101cfd00fa6ca596662526e70b82d22ec85d9d5f64",
+          "bytes": 1449,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "reverse-engineering-texts/references/teardownblueprint-v2-modeA-immanent.md",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/teardownblueprint-v2-modeA-immanent.md",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/teardownblueprint-v2-modeA-immanent.md",
+          "git_blob_sha1": "e0e1aa19b2b19aa0f13a425f2d38f0beafcdb5e9",
+          "git_mode": "100644",
+          "sha256": "c8e67ea74b6d3e48977c8337d451ff7f8d678a5b9c15ec9f00a78fde21822e80",
+          "bytes": 2882,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "reverse-engineering-texts/references/teardownblueprint-v2-modeB-transcendent.md",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/teardownblueprint-v2-modeB-transcendent.md",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/teardownblueprint-v2-modeB-transcendent.md",
+          "git_blob_sha1": "d58d50a825b136c831e0be03fa2087b74fce7e77",
+          "git_mode": "100644",
+          "sha256": "57c2bb1e87979fe7356c5f485831f05cd60a2bca04adf53156c567c1e99b93dc",
+          "bytes": 2629,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "reverse-engineering-texts/references/teardownblueprint-v2-modeC-hybrid.md",
+          "source_url": "https://raw.githubusercontent.com/dimonier/skills/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/teardownblueprint-v2-modeC-hybrid.md",
+          "browse_url": "https://github.com/dimonier/skills/blob/4ea50c5fe0505bc1e50d545543916ef134eb20d1/reverse-engineering-texts/references/teardownblueprint-v2-modeC-hybrid.md",
+          "git_blob_sha1": "b0d3cbe1fccf8f715e9cd972197a081b9e471a92",
+          "git_mode": "100644",
+          "sha256": "119fa6ccd50ddb2966c7a251b1973c64ecb32818f8e6957844b97a9da90a080b",
+          "bytes": 2907,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        }
+      ],
+      "file_count": 12,
+      "uncompressed_bytes": 46548,
+      "archive": {
+        "relative_path": "reverse-engineering-texts-4ea50c5fe050.zip",
+        "sha256": "3983fdb826e5a68815331cf00042147cbe889f53faac8dc11ec844ccc81b0e29",
+        "bytes": 19358,
+        "format": "ZIP",
+        "member_paths": "Repository-relative paths, with original bytes; no wrapper root directory."
+      }
+    },
+    {
+      "id": "templex",
+      "repository": "Aid-On/templex",
+      "repository_url": "https://github.com/Aid-On/templex",
+      "commit_sha": "8105c393f19a11e4e2b031572775f11b5557c2b7",
+      "commit_url": "https://github.com/Aid-On/templex/commit/8105c393f19a11e4e2b031572775f11b5557c2b7",
+      "commit_timestamp": "2026-11-15T16:38:21+09:00",
+      "acquired_utc": "2026-12-10T02:07:47Z",
+      "license": "MIT",
+      "license_holder": "Copyright (c) 2024 Aid-On Team",
+      "license_file": "LICENSE",
+      "license_source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/LICENSE",
+      "scope": {
+        "directory_prefixes": [
+          "src/"
+        ],
+        "additional_files": [
+          "README.md",
+          "PROCESS.md",
+          "package.json",
+          "LICENSE"
+        ],
+        "note": "Complete src directory plus README.md, PROCESS.md, package.json and LICENSE. Code reference only. CLI, tests, package lock, release tarball, submodule and runtime dependencies are outside scope."
+      },
+      "complete_for_selected_scope": true,
+      "missing_files": [],
+      "files": [
+        {
+          "relative_path": "LICENSE",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/LICENSE",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/LICENSE",
+          "git_blob_sha1": "da47c5cff28bbaae4583269fc164940bde31d223",
+          "git_mode": "100644",
+          "sha256": "5182b267d0219046ea31394c2ab53b45d6318dfc4ce4a73b6113eb18b3a46b6b",
+          "bytes": 1067,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "PROCESS.md",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/PROCESS.md",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/PROCESS.md",
+          "git_blob_sha1": "c182909048578e63940a939e2fc27641aa70338f",
+          "git_mode": "100644",
+          "sha256": "9a90265fd74f4c3b491075591c8d4356b352e31b1dd6ae131c8c1ebe04eff8b0",
+          "bytes": 6795,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "README.md",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/README.md",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/README.md",
+          "git_blob_sha1": "ccf6779e4c608f94b4ebfb4b48fbb17fd67dd63f",
+          "git_mode": "100644",
+          "sha256": "5794dfa52fd1f266873cfd513dd91a57a3383dd2b61b9aaee89daac77bb564d4",
+          "bytes": 5692,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "package.json",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/package.json",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/package.json",
+          "git_blob_sha1": "f7d427e1820b5aebe3c96275c17f9ca864474041",
+          "git_mode": "100644",
+          "sha256": "4282176675bb2dc33dc7cc1196f91a1cdc9ce4974b80c13b6339dca0dc4a15ac",
+          "bytes": 1710,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/core-analysis.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/core-analysis.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/core-analysis.ts",
+          "git_blob_sha1": "0e6aa9bfd260e05d4b00439b73911bcbe164a66a",
+          "git_mode": "100644",
+          "sha256": "cc58e068a3d55aed5707c2451e43680e812fb439bda9383200b471c78674659c",
+          "bytes": 7497,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/core-refinement.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/core-refinement.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/core-refinement.ts",
+          "git_blob_sha1": "eda0fa2363f1c666771b9132b3cef1b2322495bc",
+          "git_mode": "100644",
+          "sha256": "8975bf13f2ae7d1bf6be1cb79804c7dfbbdc9c2a650d7a0f33574a2ccf730215",
+          "bytes": 5483,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/core.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/core.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/core.ts",
+          "git_blob_sha1": "515152b64220d600b99fd704afa20a31dc3d97ef",
+          "git_mode": "100644",
+          "sha256": "c3d5d6ec8d8961631d04b532a35af3611de591ca471c92d877831749e0c52528",
+          "bytes": 4374,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/generator.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/generator.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/generator.ts",
+          "git_blob_sha1": "56860b3fc4d09dce3c8ce8197b1a27ce2641847f",
+          "git_mode": "100644",
+          "sha256": "c58fb18c81a9ef1921dc6ce9d123a79b9c32a275ad119a4a7369d497d40da877",
+          "bytes": 6026,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/index.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/index.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/index.ts",
+          "git_blob_sha1": "35f098e0b11d2377f7f921683de451cc839938a8",
+          "git_mode": "100644",
+          "sha256": "3af02ff8f478f845bd467d64a8eb8bf214099b2e40fcbc94d6e1f4c1d801c609",
+          "bytes": 1639,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/json-utils.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/json-utils.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/json-utils.ts",
+          "git_blob_sha1": "cb0d073098fcb6ba71362f9f9a8b133561148fe3",
+          "git_mode": "100644",
+          "sha256": "80e58af830abd2d134363dc79cffed663816feedddef0287fef7a793993af26a",
+          "bytes": 5089,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/keyword-utils.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/keyword-utils.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/keyword-utils.ts",
+          "git_blob_sha1": "6bc89869d40fe179c09b0cbc31f9ef04b81d45ba",
+          "git_mode": "100644",
+          "sha256": "55dd29bab7594f044a2f0eb92c40f40e27c94d0b3661797a34094e34ba89fdaf",
+          "bytes": 4389,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/patterns.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/patterns.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/patterns.ts",
+          "git_blob_sha1": "6a84248fc29426b25450619710cbdf8667fe6b2b",
+          "git_mode": "100644",
+          "sha256": "40f79f7c859599097ccbf0614aec852c3c316ef23c7cc5ad4faf23b2b8ccb6f4",
+          "bytes": 7188,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/prompts.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/prompts.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/prompts.ts",
+          "git_blob_sha1": "4255853dd2bcb73dc007b4a4a37e397a7b14f089",
+          "git_mode": "100644",
+          "sha256": "94d6bf25463cfc11f5f1abf2a251f0601571e43d48a4d6bb95c4eafbae728ea4",
+          "bytes": 4855,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/similarity.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/similarity.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/similarity.ts",
+          "git_blob_sha1": "6993c797909c6174be696e3d94830e9867ccd4f8",
+          "git_mode": "100644",
+          "sha256": "56042209cf3a1f3e4eff565d601e7f663d1ca8a66c903d5555107075963f22e4",
+          "bytes": 6813,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/structure-merger.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/structure-merger.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/structure-merger.ts",
+          "git_blob_sha1": "534863737033783c2a7e9cd61ac6e982f03ac13f",
+          "git_mode": "100644",
+          "sha256": "e6244d6c9c026ccd3f6ec7e9a7f58b982d5ce64d4998d499ebf77af74016577d",
+          "bytes": 5657,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/type-guards.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/type-guards.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/type-guards.ts",
+          "git_blob_sha1": "785de71834c28d2d3a5dcce3fa53328b2618e1d3",
+          "git_mode": "100644",
+          "sha256": "66e2ccd23ffa0fe20cf0823b8d8b6761cd09f16586be9da5ed02287f3c26a20a",
+          "bytes": 6742,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/types.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/types.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/types.ts",
+          "git_blob_sha1": "82fec73825cf64c21b2fa8bd9836825b721e8508",
+          "git_mode": "100644",
+          "sha256": "24c3a43aa8df03379b7b46d868baaf3b7645413e6c64ac739607ca8c5d3da6c4",
+          "bytes": 3049,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/utils.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/utils.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/utils.ts",
+          "git_blob_sha1": "2e0eb11105a55e8b12474c8b26488be5894b67f5",
+          "git_mode": "100644",
+          "sha256": "f9aed42fe26d1469fb477bc60a1e12d6f88738809351df4f56f5dc5fcad498b9",
+          "bytes": 8505,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "src/validation.ts",
+          "source_url": "https://raw.githubusercontent.com/Aid-On/templex/8105c393f19a11e4e2b031572775f11b5557c2b7/src/validation.ts",
+          "browse_url": "https://github.com/Aid-On/templex/blob/8105c393f19a11e4e2b031572775f11b5557c2b7/src/validation.ts",
+          "git_blob_sha1": "7cf73f8d8b8d295a9f138133c927ff561f649c84",
+          "git_mode": "100644",
+          "sha256": "b71d24caccb767d7dd8be08f8359cc4ebf89fa0248571b71c8ee739ae680302a",
+          "bytes": 5967,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        }
+      ],
+      "file_count": 19,
+      "uncompressed_bytes": 98537,
+      "archive": {
+        "relative_path": "templex-8105c393f19a.zip",
+        "sha256": "c0406deb6adfada1af486a9c4f19f2580f53af43ab0299332d7277d4e573afc8",
+        "bytes": 34685,
+        "format": "ZIP",
+        "member_paths": "Repository-relative paths, with original bytes; no wrapper root directory."
+      }
+    },
+    {
+      "id": "vale-agent-tools",
+      "repository": "vale-cli/agent-tools",
+      "repository_url": "https://github.com/vale-cli/agent-tools",
+      "commit_sha": "78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1",
+      "commit_url": "https://github.com/vale-cli/agent-tools/commit/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1",
+      "commit_timestamp": "2026-12-05T06:25:50-08:00",
+      "acquired_utc": "2026-12-10T02:07:47Z",
+      "license": "MIT",
+      "license_holder": "Copyright (c) 2016 Joseph Kato",
+      "license_file": "LICENSE",
+      "license_source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/LICENSE",
+      "scope": {
+        "directory_prefixes": [
+          "skills/from-guide/",
+          "skills/rule/",
+          "skills/vocab/"
+        ],
+        "additional_files": [
+          "LICENSE",
+          "README.md",
+          "skills/tune/house/SpellingRegional.yml"
+        ],
+        "note": "Complete from-guide, rule and vocab skill directories plus root LICENSE/README and the concrete local SpellingRegional.yml template referenced by vocab. Other named skills are optional routing/setup context, not copied execution dependencies. External Vale documentation, packages and downloaded dictionaries are outside scope."
+      },
+      "complete_for_selected_scope": true,
+      "missing_files": [],
+      "files": [
+        {
+          "relative_path": "LICENSE",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/LICENSE",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/LICENSE",
+          "git_blob_sha1": "8ed286bfc811f1fe0968e9fda6a3072be5b3c28c",
+          "git_mode": "100644",
+          "sha256": "29a16197c8d01cafcacbd9c1774b66b28d7c0f15a6aceed88e4e8068ea398470",
+          "bytes": 1068,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "README.md",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/README.md",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/README.md",
+          "git_blob_sha1": "6d825e199caefa0eaaf77145b4683360f9d4023b",
+          "git_mode": "100644",
+          "sha256": "de21d258b6b306ceca9bf229bfcea87200cc4bcfb4976c0c896558a67d2b94e8",
+          "bytes": 4252,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/from-guide/SKILL.md",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/SKILL.md",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/SKILL.md",
+          "git_blob_sha1": "554af8cda5b5299c0f79ec19510c7e52739dc62a",
+          "git_mode": "100644",
+          "sha256": "b60dbf437d8778682f9f73693f46b12b99b7eba0bbecc4d4cd579ba941e31cbf",
+          "bytes": 7235,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/from-guide/example/.vale.ini",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/.vale.ini",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/.vale.ini",
+          "git_blob_sha1": "01f65231ec14f3650035851f3cc21432b33b47c9",
+          "git_mode": "100644",
+          "sha256": "265a571753adf1c1465d58aa0a9918926f0f0d998c65cfca619cd0d9d18ac511",
+          "bytes": 82,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/from-guide/example/style-guide.md",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/style-guide.md",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/style-guide.md",
+          "git_blob_sha1": "d0c19edd4ad762f4a828eba0060c924e6a91bba4",
+          "git_mode": "100644",
+          "sha256": "3f358d3c85a64f5f94097d1899a3557b5c2a58cc4ce9f41a2a3c910cd995ec27",
+          "bytes": 986,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/from-guide/example/styles/Acme/Email.yml",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/styles/Acme/Email.yml",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/styles/Acme/Email.yml",
+          "git_blob_sha1": "c417b5d08cb6a7a345795fb6d207bcc188ec09ea",
+          "git_mode": "100644",
+          "sha256": "27d046657605a7a13b3c5a5d1643bc117a57b790fbc108c945bd552e09b29221",
+          "bytes": 370,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/from-guide/example/styles/Acme/Filler.yml",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/styles/Acme/Filler.yml",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/styles/Acme/Filler.yml",
+          "git_blob_sha1": "2dfe86020d40abbc190b926ab350bb6fa0a2fb84",
+          "git_mode": "100644",
+          "sha256": "24587f0124cc47cce9f5d98571309afae537b6ab640502a96af6c3d2673649ed",
+          "bytes": 528,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/from-guide/example/styles/Acme/HeadingPunctuation.yml",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/styles/Acme/HeadingPunctuation.yml",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/styles/Acme/HeadingPunctuation.yml",
+          "git_blob_sha1": "1525549df9bb940e8a588c5ecdf3873ac9419b43",
+          "git_mode": "100644",
+          "sha256": "8b25b82951d2827580c58d59e772d594b44dc8f2bdcc82db43b4b3809de910e2",
+          "bytes": 496,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/from-guide/example/styles/Acme/SentenceLength.yml",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/styles/Acme/SentenceLength.yml",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/styles/Acme/SentenceLength.yml",
+          "git_blob_sha1": "8a3efc796052c93d5ccd49c5e1edaad9489e5f53",
+          "git_mode": "100644",
+          "sha256": "eff23b3382fdc01e899dd968f5dc9bd4643da0612a51f3249387f5a5bc32ac4a",
+          "bytes": 632,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/from-guide/example/styles/Acme/SignIn.yml",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/styles/Acme/SignIn.yml",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/from-guide/example/styles/Acme/SignIn.yml",
+          "git_blob_sha1": "475bc90ae70a65dfb2cc3fcf3cb0cfb4fe171876",
+          "git_mode": "100644",
+          "sha256": "70f42b30760cfb7d244438afa935c1c1d08d504bcec85b1a9ebf10e12f6be624",
+          "bytes": 527,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/rule/SKILL.md",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/rule/SKILL.md",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/rule/SKILL.md",
+          "git_blob_sha1": "b2c18d4d2241e6c9095cff208761cc5a22ffd87d",
+          "git_mode": "100644",
+          "sha256": "74bdf5fdc83cc966d63740226c1e77405fd22ff41271e1af1f41feaf162ffbf2",
+          "bytes": 4349,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/tune/house/SpellingRegional.yml",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/tune/house/SpellingRegional.yml",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/tune/house/SpellingRegional.yml",
+          "git_blob_sha1": "64d4f840394b9ae20005b4e8aee48520f22e4551",
+          "git_mode": "100644",
+          "sha256": "b4b43b1439c625e5a7f912483400b32d43ee42aa332abd2c29f212c77356a82c",
+          "bytes": 880,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/vocab/SKILL.md",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/vocab/SKILL.md",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/vocab/SKILL.md",
+          "git_blob_sha1": "482a019f578f1138f36decf6c6949796227202cb",
+          "git_mode": "100644",
+          "sha256": "d35819fc3fca72b18b2b6275ed7d8a7a0425ea3b21e9245e121ad94eaaf9375e",
+          "bytes": 8353,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/vocab/scripts/dictionary.sh",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/vocab/scripts/dictionary.sh",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/vocab/scripts/dictionary.sh",
+          "git_blob_sha1": "bd359637d220777e789194d152461b5b46247611",
+          "git_mode": "100755",
+          "sha256": "079c620ac7a510a3101c7848ca4a6a0be9fef180732aff794bc7aeb3894273f1",
+          "bytes": 6259,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/vocab/scripts/import-words.sh",
+          "source_url": "https://raw.githubusercontent.com/vale-cli/agent-tools/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/vocab/scripts/import-words.sh",
+          "browse_url": "https://github.com/vale-cli/agent-tools/blob/78e5eb9f3ed73d2816ccd98c0cbff8e3c43555b1/skills/vocab/scripts/import-words.sh",
+          "git_blob_sha1": "ea0db7d3881099b099cfd9f155cb673be361d95f",
+          "git_mode": "100755",
+          "sha256": "0578ad64b213e1d1fce2ff1da44825fd2f80f89b0bfe569093311e97580c9f4b",
+          "bytes": 4715,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        }
+      ],
+      "file_count": 15,
+      "uncompressed_bytes": 40732,
+      "archive": {
+        "relative_path": "vale-agent-tools-78e5eb9f3ed7.zip",
+        "sha256": "94c0e3d9d79222c547cf3565a39e135d3923973b9df7b6fc76dfd8f5dceb5c95",
+        "bytes": 21005,
+        "format": "ZIP",
+        "member_paths": "Repository-relative paths, with original bytes; no wrapper root directory."
+      }
+    },
+    {
+      "id": "docx-template-skill",
+      "repository": "eigenpal/docx-template-skill",
+      "repository_url": "https://github.com/eigenpal/docx-template-skill",
+      "commit_sha": "14163fb7369aa8eae53c8e5af52da8da9330adb4",
+      "commit_url": "https://github.com/eigenpal/docx-template-skill/commit/14163fb7369aa8eae53c8e5af52da8da9330adb4",
+      "commit_timestamp": "2026-02-25T11:59:35-08:00",
+      "acquired_utc": "2026-12-10T02:07:47Z",
+      "license": "MIT",
+      "license_holder": "Copyright (c) 2026 EigenPal",
+      "license_file": "LICENSE",
+      "license_source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/LICENSE",
+      "scope": {
+        "directory_prefixes": [
+          "skills/docx-template/"
+        ],
+        "additional_files": [
+          "LICENSE",
+          "README.md",
+          "package.json"
+        ],
+        "note": "Complete skills/docx-template directory, including TypeScript source, prompts, agent instructions and existing compiled JavaScript, plus root LICENSE, README and package.json. Runtime dependencies, lockfile and root development/test files are outside scope."
+      },
+      "complete_for_selected_scope": true,
+      "missing_files": [],
+      "files": [
+        {
+          "relative_path": "LICENSE",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/LICENSE",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/LICENSE",
+          "git_blob_sha1": "eab3e296d6919555edf84a1a6fb4cdd5a6a5628d",
+          "git_mode": "100644",
+          "sha256": "0dfd17f90967ad45dd6902922b01ec1640e0bfbdf4e125dd1bb52a337368f5ab",
+          "bytes": 1065,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "README.md",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/README.md",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/README.md",
+          "git_blob_sha1": "d3773edef48f2d761705300be03a03a3731e05fa",
+          "git_mode": "100644",
+          "sha256": "e3455df12fea0ea7c068ca9c23d93a879a8295cdde9595201c5ca4e520fddbbc",
+          "bytes": 3162,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "package.json",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/package.json",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/package.json",
+          "git_blob_sha1": "31b206c9304d2ef05a7ffd3ed39d01a6f6ac9290",
+          "git_mode": "100644",
+          "sha256": "8e66e9bd0784fa4987df78470eaaaaf2b6cf0970fae0c0d6be594e7ff8e47e3d",
+          "bytes": 1032,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/docx-template/AGENT_INSTRUCTIONS.md",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/AGENT_INSTRUCTIONS.md",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/AGENT_INSTRUCTIONS.md",
+          "git_blob_sha1": "0b3373e5554fc51139d48742f4425257cc3a37b1",
+          "git_mode": "100644",
+          "sha256": "ac9330696ca650672418f5b4fd339943bd431ba16323901c2105a6e894cc4958",
+          "bytes": 18682,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/docx-template/SKILL.md",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/SKILL.md",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/SKILL.md",
+          "git_blob_sha1": "4a55e46a800301c0288242334f18705a1bb2f034",
+          "git_mode": "100644",
+          "sha256": "0970eb3bfabbee3ba262e43622e05ee53d8bcf4380ba174639dfec37071b4070",
+          "bytes": 5724,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/docx-template/agent/analyze.ts",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/analyze.ts",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/analyze.ts",
+          "git_blob_sha1": "164fd4509e35cf335950de57027898e3d85bc47c",
+          "git_mode": "100644",
+          "sha256": "0d2c98d334caa2097e3f9f87697ea019775e76d797b1a71a3b4eed18340826ad",
+          "bytes": 6820,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/docx-template/agent/dist/analyze.js",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/dist/analyze.js",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/dist/analyze.js",
+          "git_blob_sha1": "694c5d467b950b9b164e60a65485eccff6190cb4",
+          "git_mode": "100644",
+          "sha256": "1ea6b243a4da71d3f129b9e62a54a4bbc313cd47cfe60ddabc099a5dd848e4c6",
+          "bytes": 1290745,
+          "license": "Repository: MIT; bundled third-party license terms also apply",
+          "acquired_utc": "2026-12-10T02:07:47Z",
+          "license_note": "Original bundle retained byte-for-byte. An embedded pako notice states MIT AND Zlib. This snapshot has not audited the full dependency license set and does not relicense embedded dependencies under MIT."
+        },
+        {
+          "relative_path": "skills/docx-template/agent/dist/generate.js",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/dist/generate.js",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/dist/generate.js",
+          "git_blob_sha1": "1385f4a2d1296637806aa80872f96b9e1e51ad99",
+          "git_mode": "100644",
+          "sha256": "26db8e9d0f3aa256daa7b3d17460cd6baf70d1ad7c2d4ee5a46efd322c35abd5",
+          "bytes": 522024,
+          "license": "Repository: MIT; bundled third-party license terms also apply",
+          "acquired_utc": "2026-12-10T02:07:47Z",
+          "license_note": "Original bundle retained byte-for-byte. An embedded pako notice states MIT AND Zlib. This snapshot has not audited the full dependency license set and does not relicense embedded dependencies under MIT."
+        },
+        {
+          "relative_path": "skills/docx-template/agent/dist/refine.js",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/dist/refine.js",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/dist/refine.js",
+          "git_blob_sha1": "e83b0fce6f5a596cc34b535d48b0a5905397623c",
+          "git_mode": "100644",
+          "sha256": "85f6b80579bc1342a2e7519811bfed684fae9758f0e782cd2673e259401cdac4",
+          "bytes": 306757,
+          "license": "Repository: MIT; bundled third-party license terms also apply",
+          "acquired_utc": "2026-12-10T02:07:47Z",
+          "license_note": "Original bundle retained byte-for-byte. An embedded pako notice states MIT AND Zlib. This snapshot has not audited the full dependency license set and does not relicense embedded dependencies under MIT."
+        },
+        {
+          "relative_path": "skills/docx-template/agent/generate.ts",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/generate.ts",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/generate.ts",
+          "git_blob_sha1": "77e29a65ee34c298c6a98c024c803ef8b3417339",
+          "git_mode": "100644",
+          "sha256": "d8a86bbd799d2e7bb1cd420ffe654930f252bc4661efb4434e42c32261b7bb3d",
+          "bytes": 13039,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/docx-template/agent/prompts/analyze.md",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/prompts/analyze.md",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/prompts/analyze.md",
+          "git_blob_sha1": "6f9c8d27ce88e6a01d56f3800e559a3c78fd8817",
+          "git_mode": "100644",
+          "sha256": "fffcc901ea9c4d2cb27fb5512934dfff75d2541834980e51d092437a19627410",
+          "bytes": 1891,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/docx-template/agent/prompts/generate.md",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/prompts/generate.md",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/prompts/generate.md",
+          "git_blob_sha1": "dba36860c1036476ae2bf0f167b185e38d7494e3",
+          "git_mode": "100644",
+          "sha256": "58c76b50d9c68e572e2cf6c374593f7204ef3b0edb933613b63e4d05671e98e0",
+          "bytes": 6619,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        },
+        {
+          "relative_path": "skills/docx-template/agent/refine.ts",
+          "source_url": "https://raw.githubusercontent.com/eigenpal/docx-template-skill/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/refine.ts",
+          "browse_url": "https://github.com/eigenpal/docx-template-skill/blob/14163fb7369aa8eae53c8e5af52da8da9330adb4/skills/docx-template/agent/refine.ts",
+          "git_blob_sha1": "6521a814df0af9ceff7a3fea0889861f4216df10",
+          "git_mode": "100644",
+          "sha256": "02f37288c92cf6fcd74284b24c92c1b19565d6987f62d435cf2ad7194ca3c9b1",
+          "bytes": 15831,
+          "license": "MIT",
+          "acquired_utc": "2026-12-10T02:07:47Z"
+        }
+      ],
+      "file_count": 13,
+      "uncompressed_bytes": 2193391,
+      "archive": {
+        "relative_path": "docx-template-skill-14163fb7369a.zip",
+        "sha256": "2cd4c6f4072a6e6f63399d6b7a541b632633927a02d6f67b81d35a80dd8e5597",
+        "bytes": 451520,
+        "format": "ZIP",
+        "member_paths": "Repository-relative paths, with original bytes; no wrapper root directory."
+      }
+    }
+  ],
+  "totals": {
+    "source_repositories": 4,
+    "archived_files": 59,
+    "uncompressed_bytes": 2379208,
+    "zip_bytes": 526568,
+    "missing_files": 0
+  }
+}
