@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "project_id": "",
+  "purpose": "",
+  "language": "follow-current-request",
+  "output_format": "markdown",
+  "glossary_path": "glossary.json",
+  "template_references": [],
+  "decisions": [],
+  "task_references": []
+}
