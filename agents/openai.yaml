@@ -1,0 +1,13 @@
+interface:
+  display_name: 范文拆解与材料写作
+  short_description: 拆解范文的段落与句间逻辑，结合新材料起草并统一项目术语和核查依据
+  default_prompt: 使用 $template-guided-writing 拆解我提供的范文，确认模板规则后结合材料起草，保持逻辑与术语一致并列出缺口。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
